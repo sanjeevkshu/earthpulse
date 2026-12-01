@@ -7,7 +7,7 @@
     "dataset": "GMSL v3.1 (cached)",
     "url": "https://sealevel.nasa.gov/ftp/txt/MSL_Seasonal_v3.1.txt",
     "methodology": "https://sealevel.nasa.gov/understanding-sea-level/regional-sea-level/overview",
-    "lastFetched": "2026-11-01T09:00:27.317Z"
+    "lastFetched": "2026-12-01T19:00:36.025Z"
   },
   "thresholds": {
     "safe": 50,
