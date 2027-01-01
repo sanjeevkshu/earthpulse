@@ -7,7 +7,7 @@
     "dataset": "Mauna Loa CO₂ Annual Mean",
     "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv",
     "methodology": "https://gml.noaa.gov/ccgg/trends/data.html",
-    "lastFetched": "2026-11-01T09:00:27.506Z"
+    "lastFetched": "2027-01-01T09:35:05.054Z"
   },
   "thresholds": {
     "safe": 350,
@@ -97,7 +97,7 @@
     },
     {
       "year": 1979,
-      "value": 336.84
+      "value": 336.83
     },
     {
       "year": 1980,
